@@ -1,0 +1,28 @@
+{
+  "name": "high-value-consumable-anomaly-detector",
+  "version": "1.0.0",
+  "description": "高值耗材使用异常检测台账 — 对接耗材申领记录与手术排台数据，建立「手术类型-耗材种类-用量」基线，检测异常偏离（纵向用量异常、横向科室对比、规格匹配），生成科室级耗材异常报告，支持PDF导出和可视化台账浏览。",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@types/commander": "^2.12.0",
+    "@types/node": "^25.5.2",
+    "@types/pdfkit": "^0.17.5",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "dotenv": "^17.4.0",
+    "exceljs": "^4.4.0",
+    "pdfkit": "^0.18.0",
+    "simple-statistics": "^7.8.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  }
+}
